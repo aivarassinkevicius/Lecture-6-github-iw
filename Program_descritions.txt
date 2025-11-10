@@ -1,0 +1,14 @@
+Aplikacijos aprašymas:
+
+Noriu, kad mano programavimo agentas sukurtų Streamlit aplikaciją, 
+kuri leidžia bendrauti su Ollama dirbtinio intelekto modeliu (pvz., gemma3:4b ar bet koks kitas kuris apdoroja peiveikslėlius).
+
+Pagrindinės funkcijos:
+- Teksto įvedimo laukelis vartotojo klausimui.
+- Mygtukas "Siųsti" atsakymui gauti.
+- Rodomas atsakymas žemiau įvedimo lauko.
+- Galimybė pasirinkti, kokį modelį naudoti (pvz., llama3, phi3, mistral).
+- Aplikacija turi būti vizualiai aiški ir patogi.
+
+Tikslas:
+Sukurti paprastą sąsają, kurioje galima testuoti ir naudoti Ollama modelius tiesiog naršyklėje.
